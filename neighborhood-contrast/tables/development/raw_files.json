@@ -1,0 +1,333 @@
+{
+  "books": {
+    "sources": {
+      "books.pt.zip": "c9de331ddf4c893e205fad552a9d1074c0fe4730edd7b47952f0c05ac360612c"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/main/books.pt.zip",
+    "x_order": "F",
+    "compress": true,
+    "x": "f399dd93e34399e8eb03e949f0e8fc78c2dbf40fc2d3bafd438209bfbe646e9f",
+    "edge_index": "5be4427d3c050d55ea6a49e6cd721daba6368d7abd273e90cec8a96586f31931",
+    "raw_positives": 28,
+    "original_y": "ea419e6cc8a261434af7f1216a30ea9a9c2c34ba04c11c7458597d9404d59c25"
+  },
+  "enron": {
+    "sources": {
+      "enron.pt.zip": "ac9f74f9a0ff09b2ec3534099d124479fc590fce7f3f9fa86a38fbd436f7c7bf"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/main/enron.pt.zip",
+    "x_order": "F",
+    "compress": true,
+    "x": "bbeaf4cc54a9f8b0862861bd1d32daab226bd3997e207672a65289b58346bdfa",
+    "edge_index": "96a2b82e72c1db51b7ebef930e68a152256e695576cf7bcaf0c6a726ac7988a3",
+    "raw_positives": 5,
+    "original_y": "2d82a61f0762c8ebbcd278d5c9945b040c90aee5c2cdf694eafcb1a8e01f409c"
+  },
+  "reddit": {
+    "sources": {
+      "reddit.pt.zip": "276432d36219349b7ad98e974649f73c94e124e11f5282f53b1ec41086c1e18a"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/main/reddit.pt.zip",
+    "x_order": "F",
+    "compress": true,
+    "x": "70fe89e2ae774ef2850cd409a406cba7113f653e5059ed60cb087973ad4a43cc",
+    "edge_index": "d3f47597a66d52bae9b0b69e37952bf623e3c7171b4f3f354640d4f82b5af8e9",
+    "raw_positives": 366,
+    "original_y": "152aeb7e85bb9b47f4649884e99c0cac274c5e2eca9d099f87264d860690533c"
+  },
+  "facebook": {
+    "sources": {
+      "facebook.mat": "606d8cce2f9a9d2829244f5691d1abf0c3a5e0f28a2ade25a7ca7df304184163"
+    },
+    "url": "https://raw.githubusercontent.com/mala-lab/TAM-master/e82ead0584b9b807d4db56a9ffdf89ff94c74dfa/data/Facebook.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "1dd84a6f3de8958a4f027d5b533e5d6e111d30321a80369b3e23c5acf7343ff9",
+    "edge_index": "aee84ad2ad5864794318a38ea7e27be3505710c1607c9cb0d5fe8cc0c3267d7c",
+    "raw_positives": 25,
+    "original_y": "f82f9f6f33eb1c3ed89867f4ba93f2feb01193e4d817c8957a504b4597ab2502"
+  },
+  "amazon": {
+    "sources": {
+      "amazon.mat": "6677b4f17f594c4169df3717fc9da9c6b06d1dfcc28e5f0d42beedf4c7843dd3"
+    },
+    "url": "https://raw.githubusercontent.com/mala-lab/TAM-master/e82ead0584b9b807d4db56a9ffdf89ff94c74dfa/data/Amazon.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "a118be7f9b53653ec6a26fe8b087374be8a30ed3acae7289bc98a1b195836ce4",
+    "edge_index": "6cd48060c8856e2668d3fd11b850653aa5aac4203a58e50eb04bad490ae29cca",
+    "raw_positives": 693,
+    "original_y": "631174a515eacdc30f2d34659b78fc6c8faa80ec6f266befee20dd9fc90cfecc"
+  },
+  "amazon_all": {
+    "sources": {
+      "amazon_all.zip": "c1b7a1f8cd8621467d5121b690fef61a7d398e4f582232bb3e8a154424f7a5b9"
+    },
+    "url": "https://raw.githubusercontent.com/YingtongDou/CARE-GNN/a64ff7523e187a24251f7ca88435d2c9d8f7dcd9/data/Amazon.zip",
+    "x_order": "C",
+    "compress": true,
+    "x": "063d12c2db83b93229574fff15c7c65c8b2f6e1a686f7c7e0212722c583742ad",
+    "edge_index": "03aa6f1b42bd08dfe9c53933904c6e2791f8e9f6bb7dda5011bd3a9f9c5271ea",
+    "raw_positives": 821,
+    "original_y": "0ead23dc3a0cfb2467d95fab412a341527eb39c48e1c2eff527ecea71c3afb66"
+  },
+  "inj_amazon": {
+    "sources": {
+      "inj_amazon.pt.zip": "8b458d9bbcad84048dc866fda77067b7a71f3ed0c0caba89f2455b982881a1de"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/77976df4129f5f753907beea4945bd3e21d0251f/inj_amazon.pt.zip",
+    "x_order": "C",
+    "compress": true,
+    "x": "de5966ac7628a7352d52da26889591abda5b988a2f853b18711500ef5eb11689",
+    "edge_index": "36e04eebc991036b4b4beb61fe0874ed2d9d8b7985786911349b35a8dda880ac",
+    "raw_positives": 694,
+    "original_y": "0d523f820443c213f00e9f8952112905ea8a0bbaf3afd7b93772d0b650c7a67d"
+  },
+  "tfinance": {
+    "sources": {
+      "tfinance.dgl": "b7d853ec4079e9f7137c03f78a044b1c33d0ff5ed6caa297b895542a7c8e3700"
+    },
+    "url": "https://drive.google.com/drive/folders/1PpNwvZx_YRSCDiHaBUmRIS3x1rZR7fMr?usp=sharing",
+    "x_order": "C",
+    "compress": true,
+    "x": "b330e6183b8e7439fb2634b92fe14f9090089d20beed06b09ca48fdee9011c70",
+    "edge_index": "343ba8609a5f5dff343326aeed7463138a429b005cb8756aeb0b818aef4873a8",
+    "raw_positives": 1804,
+    "original_y": "ba18b996ffa739fddca2b82f5504c9845b2acaa7ab21f4fc37b7fb5ff9b8a9b4"
+  },
+  "weibo": {
+    "sources": {
+      "weibo.pt.zip": "e3d72d92f01cc67440b5ae15fff56cd7bd7e2b6dcd25af7d7c7f86b710879b57"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/13e75cd16e5b674ac84fd6adfea8286ef0b69203/weibo.pt.zip",
+    "x_order": "F",
+    "compress": true,
+    "x": "ea596cb6982c8cfcbab8a420fecf571dd258e22d4022007a2121a4b948afaa45",
+    "edge_index": "f9eb03fda8048178f259899721cd17d90b70ec3c42cc3f3aaa16cc0242872904",
+    "raw_positives": 347,
+    "original_y": "b85786133cf85032549d3c3ece98ffabd2a91f5c1823eebbc01ca9170dcb062e",
+    "masked": {
+      "file": "weibo-masked.pt.zip",
+      "url": "https://raw.githubusercontent.com/pygod-team/data/84b705912dd4b448b7c46f47924d10dbbb624901/weibo.pt.zip",
+      "sha256": "c4a5fe4ca61a9566e051bf0544816c9340c49b031dfd07693b473d18e4e6f2f9"
+    }
+  },
+  "cora": {
+    "sources": {
+      "cora.mat": "f59a2eb3c747d17d4ae409b99a863e155f9cb2559b529814b7d8e842ef72bdf9"
+    },
+    "url": "https://raw.githubusercontent.com/ZhongLIFR/AutoGAD2024/78ad77c5366941d567eb3824901e63cf77e20cbf/ANEMONE/dataset/cora.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "094d9f802c87b51ca3c062b76c45a0b87cca2ca406d56deb695d7d03f3a8f181",
+    "edge_index": "2fe68839cf984783d72427db67ae136b4191b62cf9c670e6f8fd8c787ab57cc8",
+    "raw_positives": 150,
+    "original_y": "1813fcdcbc696625a4b96e12389167db44ba49f208c11f0dc63ace141a5b3408"
+  },
+  "acm": {
+    "sources": {
+      "acm.mat": "31833bd23c8fa8d3aa3358876ebea43cf77d03fb4068f2a3b73b3d7dda2b6e98"
+    },
+    "url": "https://raw.githubusercontent.com/ZhongLIFR/AutoGAD2024/78ad77c5366941d567eb3824901e63cf77e20cbf/ANEMONE/dataset/ACM.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "67efce536d031d901f6cf334fc520694f36aad2b472a461bc34634d92d61b85a",
+    "edge_index": "a73f2bb4b1a2c81b19629d27ffbeda39ed410d6fc334c45978f449b843c9281b",
+    "raw_positives": 597,
+    "original_y": "ab7049139f6a7585f2a07b9b8aaac7acd92caea38fa108a72d8446a2965aff65"
+  },
+  "citeseer": {
+    "sources": {
+      "citeseer.mat": "93073ac65e4e671a565a20ab9451e777feafeb8e532f618d06446914b5af1223"
+    },
+    "url": "https://raw.githubusercontent.com/ZhongLIFR/AutoGAD2024/78ad77c5366941d567eb3824901e63cf77e20cbf/ANEMONE/dataset/citeseer.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "4cb1461f9598e34592258e8ef765dd3f860bff39e635ef855dfec6c5e74ca6e8",
+    "edge_index": "c0be63e18032bb5f36f6055c40d926075a7b5c42ad7143c5cd8559a13840101a",
+    "raw_positives": 150,
+    "original_y": "bb94652da139562a563c66e74c4ba9114393848ba2b015fd692677718d94bdab"
+  },
+  "pubmed": {
+    "sources": {
+      "pubmed.mat": "ab1ac1b31bc9b178eefe29128a7d5e5dbb5dff4be925396dfe70522c7c73d075"
+    },
+    "url": "https://raw.githubusercontent.com/ZhongLIFR/AutoGAD2024/78ad77c5366941d567eb3824901e63cf77e20cbf/ANEMONE/dataset/pubmed.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "4edf1f868b7cf1f0225dd3227d5a0200d790822b25cb386844123ff45298d64d",
+    "edge_index": "5308317413d187f7b93635bf267feed2fcc6c389661d8bed84ea27d01e2664e6",
+    "raw_positives": 600,
+    "original_y": "8b7f158ca34ffa2f9207cbe81217658d2020c7dddc20124cf5b40ff304fda186"
+  },
+  "arc_cs": {
+    "sources": {
+      "arc_cs.mat": "1d3eb800cc0d1c0fbbb3658cc2393693fca6172cf48cfb94115397b3f65e1989"
+    },
+    "url": "https://raw.githubusercontent.com/yixinliu233/ARC/f8be54f37710d8dc6449193b7fbc2260d433df34/dataset/cs.mat",
+    "x_order": "C",
+    "compress": true,
+    "x": "50a6f4d24724a717647657ec7e59993a8021a8b73ee726ad41e337feba41557f",
+    "edge_index": "a2afc2f7f4313f7df964b9dfb357016e08b1ddbc717d2c3423524ff1f0069f93",
+    "raw_positives": 600,
+    "original_y": "9176b0a86cafffb65def3eeab01e9f97825ac233c940c8f0671f28b6e149c40e"
+  },
+  "disney": {
+    "sources": {
+      "disney.pt.zip": "761d111a6ec9d545445241fab8a6056333d9f1c65a61a6b72604ce486fffe949"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/main/disney.pt.zip",
+    "x_order": "F",
+    "compress": true,
+    "x": "e668763a6db80d39115a83d001d20ce44c852104dcd0e8dc7ee09a8e0d6467c2",
+    "edge_index": "c9b5f4dff5bb27e122fc868222ad7f9fb26b706f1513469e2d00802e4528c71b",
+    "raw_positives": 6,
+    "original_y": "bf1d1782bfe0ae88a6f0cf799b957e60117d4ca46a22f5c9b82a1842624e0dfc"
+  },
+  "blogcatalog": {
+    "sources": {
+      "blogcatalog.mat": "61800276a2e649e3cf5660858c1e997c50dad4569d796d3b8e3d9dae591144a6"
+    },
+    "url": "https://raw.githubusercontent.com/ZhongLIFR/AutoGAD2024/78ad77c5366941d567eb3824901e63cf77e20cbf/ANEMONE/dataset/BlogCatalog.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "3f27d0ed62477c456450d5dcd98622e2bd2e23e0b6153b49cf59b9ba6ecaaa32",
+    "edge_index": "b485ec356850e268bd2e72ab0bffeeedb6a744b8ebbbc708c11417c8acce74c4",
+    "raw_positives": 300,
+    "original_y": "bf3c4e9eed6cad7eebd655090e681faf3c9f9b55c9bc2e0518b0d8f9b8b3eb82"
+  },
+  "flickr": {
+    "sources": {
+      "flickr.mat": "cedf474b3d829ba1a5386e86c76c37cd1c09fcd3b9eed718bfcae8b92bbf612b"
+    },
+    "url": "https://raw.githubusercontent.com/ZhongLIFR/AutoGAD2024/78ad77c5366941d567eb3824901e63cf77e20cbf/ANEMONE/dataset/Flickr.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "8a73c53ffa9caefc400ef527da74837db30c4c72d70cc1a9441bf695755c1ecf",
+    "edge_index": "38bafab8070f386007f5559971ccb2bed88c5d1a005fbe43da6ff5ae524852ab",
+    "raw_positives": 450,
+    "original_y": "53cf47eda4c5eac84acafcdb30e827c00c7adbf2dfc8d5767678ab4e3b1e878c"
+  },
+  "yelpchi": {
+    "sources": {
+      "yelpchi.mat": "61eae7fd894b54840eb7038d52bbf9e3802704ccd16a74526dd2fff3cbff72ca"
+    },
+    "url": "https://raw.githubusercontent.com/mala-lab/TAM-master/e82ead0584b9b807d4db56a9ffdf89ff94c74dfa/data/YelpChi.mat",
+    "x_order": "F",
+    "compress": true,
+    "x": "898431e904b5873bb3b978bf372316fcdf46415833a5a0b78d6e7deefd5d1c2a",
+    "edge_index": "188a1cbae865d3ed57bfaeae60f6b4c9677e3d7642d58b977c6baa8e8128439b",
+    "raw_positives": 1217,
+    "original_y": "ba5644fb0c33a57f497150eb55ca4b3a996e20764e417d21d4f232a5a9d2d010"
+  },
+  "inj_cora": {
+    "sources": {
+      "inj_cora.pt.zip": "4dfaa72e7b32e55f62471bba11bfd016b4ab625dc3d5cd964f6d565d5708c02c"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/77976df4129f5f753907beea4945bd3e21d0251f/inj_cora.pt.zip",
+    "x_order": "C",
+    "compress": true,
+    "x": "54c0ead5f5583753378446cdf64ff4afa9b28185b4ed499c18335c4b11d63ea5",
+    "edge_index": "32c31cf57417cc1132913c380f25c8fbd154e5f926402a48ee3276242c898f3c",
+    "raw_positives": 138,
+    "original_y": "ab55554510f631f45ba05607e1c7597a6cb797dcd6509c5c1245740e70512a99"
+  },
+  "inj_flickr": {
+    "sources": {
+      "inj_flickr.pt.zip": "90ee0f0ddd0ab923e8e08e0dbebc576a3d83d111a39415c8df430bf10b3ed42c"
+    },
+    "url": "https://raw.githubusercontent.com/pygod-team/data/77976df4129f5f753907beea4945bd3e21d0251f/inj_flickr.pt.zip",
+    "x_order": "C",
+    "compress": true,
+    "x": "855f7b3dba7c4bc8338105faf435d57d61ebea29a14d2b5c5ae726b840816be0",
+    "edge_index": "42b0b68158390392b9e1e73995126def1c7279cf641a7118033c19ec82bee02f",
+    "raw_positives": 4414,
+    "original_y": "407e508054ef2f00de102707e48bf1a7c82eb1f4f9d7336c896e98097404bec2"
+  },
+  "arc_photo": {
+    "sources": {
+      "arc_photo.mat": "561a379de758693f6169e9b3263b9b491e181e18c4c3056a509d05700cda6408"
+    },
+    "url": "https://raw.githubusercontent.com/yixinliu233/ARC/f8be54f37710d8dc6449193b7fbc2260d433df34/dataset/photo.mat",
+    "x_order": "C",
+    "compress": true,
+    "x": "329e491a54f030ee2e6929edaea7e8c92ef92f2a5325cf09979dcf34d14c0c13",
+    "edge_index": "9a45b60efa9011bb0e23082d8655fb8f9a1e204675dec7f948fa5d495a2524b9",
+    "raw_positives": 450,
+    "original_y": "514e05cc65a5f868a3cd1fa2d640617e7cd0d664277fb73c54dccecdbb14aa1c"
+  },
+  "tolokers": {
+    "sources": {
+      "tolokers.npz": "dacf3ac94cec53d03cd2adb5255c08b33dee1656c33ca8164a464bd9450a1667"
+    },
+    "url": "https://raw.githubusercontent.com/yandex-research/heterophilous-graphs/a431395582e929d88271309716bea4fe24ce6318/data/tolokers.npz",
+    "x_order": "C",
+    "compress": true,
+    "x": "d70a2b3d04774f11e8d8e94f659b493c7cb86eae0c22bdfbecd2e36fc0577809",
+    "edge_index": "15f2325796519cb3ac1a9f9940b428c87a262cf262680b14be5bc72671733ce5",
+    "raw_positives": 2566,
+    "original_y": "8ee44481ddf2ae7b4cff30e6b00054c22efc6c5f2715c48a65e94bc02d4f35a9"
+  },
+  "questions": {
+    "sources": {
+      "questions.npz": "757ebd772bab1475c4dd951ca9e364400c6db161656cff9d21780ee874cf3074"
+    },
+    "url": "https://raw.githubusercontent.com/yandex-research/heterophilous-graphs/a431395582e929d88271309716bea4fe24ce6318/data/questions.npz",
+    "x_order": "C",
+    "compress": true,
+    "x": "510a05940aeb8d81ee7cbf9a55f4f32b61ed1c3e9d363c0561cd138a9a5675b8",
+    "edge_index": "bf8007a8f26ed6b85885c3c2a7e54c131873c7ca1a7256ca1faafc53afcd761b",
+    "raw_positives": 1460,
+    "original_y": "fded1091372656f79779714c8591f77c999dd7bb9893e8035788c9c552e4f409"
+  },
+  "yelpchi_all": {
+    "sources": {
+      "yelpchi_all.zip": "3a31296b951e6c8158dddb783ff2c62709fa987d106bbe21e59f8e119053cec3"
+    },
+    "url": "https://raw.githubusercontent.com/YingtongDou/CARE-GNN/a64ff7523e187a24251f7ca88435d2c9d8f7dcd9/data/YelpChi.zip",
+    "x_order": "C",
+    "compress": true,
+    "x": "ce18381aeaa346f2b4e91a93a60d78a3c080782fb25258d4ac3da1c3f0e8f07c",
+    "edge_index": "307f44f743ae392b2a5e6dee6769df0c54b9e166fd716f26887ec66b796b6f53",
+    "raw_positives": 6677,
+    "original_y": "1c0a32ad2ac59e6be078620a4e5cb044b07c42a812191d873cecac08e876b2fd"
+  },
+  "elliptic": {
+    "sources": {
+      "elliptic_classes.zip": "4ca957f0ceffd5dd164e255c7d5ad9ee69a6fa64ae1dd94d6f113e5ebf3b07ba",
+      "elliptic_edgelist.zip": "a2f9f6b67a39da2d8cf87fe77b9db89571ba6d880e5dd5b5991dc45c80fa34ec",
+      "elliptic_features.zip": "d33d62159e64b5e889f1a7ea880227c612775b58d409598855e0c4400fa52b3e"
+    },
+    "url": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set/versions/1",
+    "x_order": "C",
+    "compress": true,
+    "x": "f65ea21be385059ff67788203ea5146f4b5cbbdd24ecc6805def4f9d9200e9b3",
+    "edge_index": "39a870388813664f22cba44a175bf36e7500c0d007f80d42f043c312a96d4ef5",
+    "raw_positives": 4545,
+    "original_y": "2902d89a9f942ca739d47830faafb69dfed0210d2a7c9ca18aa449148ac008f7"
+  },
+  "dgraphfin": {
+    "sources": {
+      "dgraphfin.npz": "95470dab2c48523f7118a92204c090de37a957bb053bd5841c7bdba09558ba85"
+    },
+    "url": "https://dgraph.xinye.com/dataset",
+    "x_order": "C",
+    "compress": false,
+    "x": "26a0117c496b521cc0802516009cf03f34c910a9c289a866f91e35dbea600f0b",
+    "edge_index": "9c4a7f3710430316bca7dca1fa453b5be0079ce41b78f54c85c61ff2b4583008",
+    "raw_positives": 15509,
+    "original_y": "c7230ca59ebe076358db6c4f8f68049f2bdd78fd121130144301d281db41a65f"
+  },
+  "tsocial": {
+    "sources": {
+      "tsocial.dgl": "8d577114cff12f7de35eda2974f17825ef9febe20c661e95e8d21072a6dfc8d0"
+    },
+    "url": "https://drive.google.com/file/d/10nY_IwxT32KdfpcTqoy8wgckXK2xayXd/view",
+    "x_order": "C",
+    "compress": false,
+    "x": "4c3fc4b427fa2c6b05fae055b1e5906d5ee531cf2c13b1f6b41ac97ac51f11ec",
+    "edge_index": "e019fb90659104cb382a86e4c70d18834ddfb03ed5db1f60175108beeb40867f",
+    "raw_positives": 174280,
+    "original_y": "fee8b3f5ec17043d23764cfcfc0336ee2f64fc61d2e9f782e1eb2d79142055a0"
+  }
+}
