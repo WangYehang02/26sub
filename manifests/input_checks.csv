@@ -1,0 +1,35 @@
+file,staged_sha256_matches,additional_check,git_blob,pyg_reference
+adj_full.npz,1,pyg_file_id,,PyG 2.6.1 flickr.py 1crmsTbd1-2sEXsGwa2IKnIB7Zd3TmUsy
+amazon_electronics_computers.npz,1,repository_blob,8120e4148a330b3fafe37c4476823302d9d834b9,
+amazon_electronics_photo.npz,1,download_sha256,97323743cb56aca9dd611f5b4b46862c1c9c6bd9,
+blogcatalog.zip,1,pyg_file_id,,PyG 2.6.1 attributed_graph_dataset.py 178PqGqh67RUYMMP6-SoRHDoIBh8ku5FS
+class_map.json,1,pyg_file_id,,PyG 2.6.1 flickr.py 1uxIkbtg5drHTsKt-PAsZZ4_yJmgFmle9
+feats.npy,1,pyg_file_id,,PyG 2.6.1 flickr.py 1join-XdvX3anJU_MLVtick7MgeAQiWIZ
+flickr.zip,1,pyg_file_id,,PyG 2.6.1 attributed_graph_dataset.py 1tZp3EB20fAC27SYWwa-x66_8uGsuU62X
+ind.citeseer.allx,1,repository_blob,592091071ac35b78599c722d0e60b1c655711728,
+ind.citeseer.ally,1,download_sha256,7503f81a0b6ac1cc21cb5a97073542a6b1dfe99c,
+ind.citeseer.graph,1,download_sha256,a01dca663d0103c130f525017a4a9c313037e286,
+ind.citeseer.test.index,1,download_sha256,62d9e3d5ed53c66b069125af98529d76c70d9b3e,
+ind.citeseer.tx,1,download_sha256,b2aff18aa1fc6f4f5e8c64db7643b59b24e42584,
+ind.citeseer.ty,1,repository_blob,3795f79df0cd1123f4478b77c148a5fbacc4cefb,
+ind.citeseer.x,1,download_sha256,f094104a66f2689ffbd01085fe6a856689e9db9e,
+ind.citeseer.y,1,download_sha256,e857ac49b611da98e101a068cf4855350274f68a,
+ind.cora.allx,1,download_sha256,44d53b1fece343538e45592caac521d73c6f98d6,
+ind.cora.ally,1,download_sha256,04fbd0b083d09341fcf16b395c642329637f0542,
+ind.cora.graph,1,download_sha256,4d3bf85dfc8b1c105a2c995597a1b3eed6947925,
+ind.cora.test.index,1,download_sha256,ded8092db4cd767a367eebe09003b954a5316f24,
+ind.cora.tx,1,download_sha256,6e856d777401ee15dc8619db76c97d0a40ba2d60,
+ind.cora.ty,1,download_sha256,da1734ab670b5c8ecee78a9c30b35566df916f4b,
+ind.cora.x,1,download_sha256,c4a91d008245403e7f26aa616b437191509793c0,
+ind.cora.y,1,download_sha256,58e30ef120d3553cfaac33ff28c6b5436dbef661,
+ind.pubmed.allx,1,download_sha256,3b86bccf08111c37c632a9dd8ab63db25ea76361,
+ind.pubmed.ally,1,download_sha256,4c8bcdc80882dd225fe4dd4fafd723baa616ac97,
+ind.pubmed.graph,1,download_sha256,76eb87e628a6b9d43fc31ea42c8c6c8f3e52b404,
+ind.pubmed.test.index,1,repository_blob,41f6befcb7750cc4858cb852f2b349a9598cb2f4,
+ind.pubmed.tx,1,download_sha256,eee4f3c988fde0da87a9ec7b01ca5e7863c1b1f1,
+ind.pubmed.ty,1,download_sha256,225a0bb9bb6430e3925d04688daf6a0da964c07a,
+ind.pubmed.x,1,download_sha256,16c0eca8d2b3297014ff80327416f9332eda10d7,
+ind.pubmed.y,1,download_sha256,e86670576c85340eeb2271b3c918bfa89322b2cf,
+lastfm_asia.zip,1,download_sha256,,
+ms_academic_cs.npz,1,download_sha256,9bdd7da943d86b74297e8d32e99eb64245b52835,
+wikics.json,1,download_sha256,f1b743119df1a7a3bca449039c54034ae623a756,

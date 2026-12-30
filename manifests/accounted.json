@@ -1,0 +1,10 @@
+{
+  "N_R": 600,
+  "N_U": 400,
+  "N_pre": 10,
+  "arms": 120,
+  "external_models": 3,
+  "fits": 1800,
+  "measures_read": false,
+  "utc": "2026-12-26T20:07:24Z"
+}

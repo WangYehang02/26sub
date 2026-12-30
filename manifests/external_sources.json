@@ -1,0 +1,38 @@
+{
+  "goldenNormal/vgod-github/my_model.py": [
+    "d09884509759d068e0ee954ebc3f3499f83a64cf",
+    "03564bd797804f887e338319caea1c0e07cdf70b"
+  ],
+  "goldenNormal/vgod-github/train_sep.py": [
+    "d09884509759d068e0ee954ebc3f3499f83a64cf",
+    "7115b108fb2dd552e07e5e554fa694660a81d328"
+  ],
+  "goldenNormal/vgod-github/transform.py": [
+    "d09884509759d068e0ee954ebc3f3499f83a64cf",
+    "2a06c999669ce0eca09b9b51ee6c7e9ed3e16de6"
+  ],
+  "goldenNormal/vgod-github/readme.md": [
+    "d09884509759d068e0ee954ebc3f3499f83a64cf",
+    "e1f3bb4da702edc5ea4d6d171cc0783fa7921242"
+  ],
+  "mala-lab/TAM-master/README.md": [
+    "e82ead0584b9b807d4db56a9ffdf89ff94c74dfa",
+    "a7b3998337b974419d3a67f6f500a051d341199b"
+  ],
+  "mala-lab/TAM-master/utils.py": [
+    "e82ead0584b9b807d4db56a9ffdf89ff94c74dfa",
+    "30a3c492c89e7935fe14a4aa6e428874c0efe8a2"
+  ],
+  "mala-lab/TAM-master/model.py": [
+    "e82ead0584b9b807d4db56a9ffdf89ff94c74dfa",
+    "516f3a118ef9f3f068ce5e2b2282e44825bf315d"
+  ],
+  "mala-lab/TAM-master/train.py": [
+    "e82ead0584b9b807d4db56a9ffdf89ff94c74dfa",
+    "4a97efae1e9037ea0a49665773e6bee6c78b8d26"
+  ],
+  "Graph-COM/GAD-NR/README.md": [
+    "b0a9590b10d0b9490e6d6cdfa60e7c50eb232c0d",
+    "ec76e4f5bb6203ab5f9e15c91817f5c175c34db3"
+  ]
+}

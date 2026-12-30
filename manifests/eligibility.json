@@ -1,0 +1,15 @@
+{
+  "scope": "Both sources were proposed before processing. No scored R1 or R2 parent has one of these names or entities by design. No claim about worldwide prior development. If an exact overlap or unrecoverable source is later documented, retain it in a separate disclosed row. Do not substitute a better graph.",
+  "sources": {
+    "lastfm_asia.zip": "https://snap.stanford.edu/data/lastfm_asia.zip",
+    "wikics.json": "https://raw.githubusercontent.com/pmernyei/wiki-cs-dataset/f5207315d649377f936edb66d7d93f5342f01d81/dataset/data.json"
+  },
+  "candidates": [
+    "lastfm_asia",
+    "wikics"
+  ],
+  "independent_def": "Source-held-out controlled replication, unrelated domain of entities, not in R1/R2. LastFM mutual users with binary liked-artist attributes, country strata. Wiki-CS articles with provided vectors and public topic strata. These classes are for swapping only. No real anomaly supervision claims. No user metadata release.",
+  "eligibility": "Authentic original attributes, graph and independently supplied single node category, no injected labels, simple undirected like public PyG WikiCS default and LastFM mutual edges. No self loops or duplicates. Float32. No tuning. Verify no exact matches to development graph fingerprints and sufficient legal 4-tuples for all fixed seeds. Track all failures. The canonical symmetrization defines degree; original hyperlink direction not a claim.",
+  "construction": "Use R2 random, disjoint quartets of equal degree, 4 distinct rows and two nodes each from two classes in both arms. Matching rate 4 floor(N/80). Seeds 2026122900..19, source indices 9 and 10, fit seeds 1601..1605. Report each site, unweighted across two separately. Labels for operations only. No scoring, fitting, geometry construction, or Dmis before a final recipe freeze. No modifications after unblinding.",
+  "role": "Primary C4-vs-C1 and C4-vs-C2, M gains and controlled interactions in AP, full score. C5 remains secondary. Isolate self, density, pool and geometry effects with R3 controls in the same held-out run. Additional prespecified baselines may be added before first look. Results shown for both graphs independently, no model selection on them."
+}

@@ -1,0 +1,10 @@
+{
+  "mechanism": "held4",
+  "notes": "Internal hash receipt, no public preregistration or trusted timestamp.",
+  "numpy": "1.24.4",
+  "prior_held_fits": 0,
+  "prior_scores": 0,
+  "python": "3.8.20",
+  "source_receipt": "163589d9b9bf9b86f982b9f1214c5c2cd3104ac6bdd20593c6334470ad7298e6",
+  "utc": "2026-12-26T16:24:54Z"
+}
